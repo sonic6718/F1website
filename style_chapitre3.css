@@ -1,0 +1,195 @@
+/* *******************************************************
+
+# Nom ......... : style_chapitre3.css
+
+# Rôle ........ : Feuille de style du site web sur le thème de la Formule 1
+
+# Auteur ...... : Etudiant
+
+# Version ..... : V1.0
+
+# Date ........ : 7/11/2025
+
+# Licence ..... : réalisé dans le cadre du cours de L1 "Informatique Fondamentale, Partie 2 : UOR"
+
+# (../..)
+
+# Compilation : Pas de compilation pour une feuille de style CSS
+
+# Usage : Ouvrir le fichier HTML correspondant avec un navigateur web (ex : Firefox)
+
+# ******************************************************** */
+
+/* Sélecteur du corps de la page HTML */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* La police fait 2 fois la taille de la largeur de la fenêtre mais ne descend pas en dessous de 12 pixels, ni ne monte au dessus de 20 pixels. */
+    font-size: clamp(12px, 2vw, 20px);
+
+    /* Image de fibre de carbonne en arrière-plan, avec utilisation de linear-gradient pour mettre un "voile" qui assombrit l'image (plus lisible ainsi) */
+    background-color: white;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.47), rgba(0, 0, 0, 0.47)), url("fond_marges.jpg");
+    /* L'image doit couvrir tout l'arrière plan de la boîte */
+    background-size: cover;
+    /* Répétition du motif de l'image, même si normalement pas nécessaire ici */
+    background-repeat: repeat;
+}
+
+/* Sélecteur pour les liens hypertexte */
+a:link {
+  color: rgb(34, 124, 147);
+  text-decoration: none;
+}
+
+/* Sélecteur pour les liens hypertexte déjà visités */
+a:visited {
+  color: rgb(179, 6, 179);
+}
+
+/* Sélecteur pour les liens hypertexte survolés par la souris */
+a:hover {
+  color: rgb(255, 98, 0);
+  text-decoration: underline;
+}
+
+/* Sélecteur pour les liens hypertexte actifs */
+a:active {
+  color: red;
+}
+
+/* Sélecteur pour une classe personnalisée */
+.custom-title {
+
+    /* Texte majuscule */
+    text-transform: uppercase;
+    /* Famille de polices */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* Couleur du texte */
+    color: #ffcc00;
+    /* Ombre du texte */
+    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+    /* Bordure */
+    border: 5px solid rgb(0, 0, 0);
+
+    background-color:rgb(0, 0, 0);
+    /* Image de drapeau à damiers en arrière-plan */
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("damiers.jpg");
+    background-size: cover;
+    background-repeat: repeat;
+    padding: 20px;
+}
+
+.custom-white-bg {
+    background-color: white;
+}
+
+.custom-grey-bg {
+    background-color: rgb(231, 220, 220);
+}
+
+/* Je surcharge la classe carousel-item en ajoutant mes propres propriétés CSS */
+.carousel-item{
+
+    /* Une diapo prend au moins 50% de la hauteur de la fenêtre */
+    min-height: 50vh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border: 4px solid black;
+    /* La police du titre de la diapo est 2 fois supérieure à celle de la police du conteneur parent */
+    font-size: 2em;
+}
+
+.custom-monaco {
+    /* Image du circuit de Monaco en arrière-plan */
+    background-color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("monaco.jpg");
+    /* Je force l'image à prendre toute la taille disponible, sa déformation n'étant selon moi pas préjudiciable ici */
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.custom-silverstone {
+    /* Image du circuit de Silverstone en arrière-plan */
+    background-color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("silverstone.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.custom-monza {
+    /* Image du circuit de Monza en arrière-plan */
+    background-color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("monza.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.custom-spa {
+    /* Image du circuit de Spa Francorchamps en arrière-plan */
+    background-color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("spa.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.custom-autres {
+    /* Image du calendrier de la saison de F1 en arrière-plan */
+    background-color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.47), rgba(0,0,0,0.47)), url("calendrier_f1.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* Je cible les <td> enfants directs de ma classe pour surcharger le style Bootstrap par défaut */
+.mclaren-bg > td {
+    /* Couleur de fond spéciale pour McLaren */
+    background-color: rgb(230, 120, 0);
+}
+
+.ferrari-bg > td {
+    background-color: rgb(239, 26, 45);
+    color: white;
+}
+
+.redbull-bg > td {
+    background-color: rgb(0, 20, 100);
+    color: white;
+}
+
+.mercedes-bg > td {
+    background-color: rgb(0, 161, 155);
+}
+
+.aston-bg > td {
+    background-color: rgb(3, 110, 95);
+    color: white;
+}
+
+.alpine-bg > td {
+    background-color: rgb(231, 84, 128);
+}
+
+.haas-bg > td {
+    background-color: rgb(240, 240, 240);
+}
+
+.racingbulls-bg > td {
+    background-color: rgb(200, 16, 46);
+    color: white;
+}
+
+.williams-bg > td {
+    background-color: rgb(0, 140, 200);
+}
+
+.sauber-bg > td {
+    background-color: rgb(0, 200, 0);
+}
+
+/* Sélecteur du pied de page */
+footer {
+    background-color: rgb(231, 220, 220);
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,368 @@
+<!-- *****************************************************
+
+# Nom ......... : copie_chapitre3.html
+
+# Rôle ........ : Site web sur le thème de la Formule 1 avec CSS
+
+# Auteur ...... : Etudiant
+
+# Version ..... : V1.0
+
+# Date ........ : 3/11/2025
+
+# Licence ..... : réalisé dans le cadre du cours de L1 "Informatique Fondamentale, Partie 2 : UOR"
+
+# (../..)
+
+# Compilation : Pas de compilation pour un site web
+
+# Usage : Ouvrir le fichier avec un navigateur web (ex : Firefox)
+
+# ****************************************************** -->
+
+<!-- Le début du document HTML -->
+<!DOCTYPE html>
+<!-- Langue : Français -->
+<html lang="fr">
+
+    <!-- Début des métadonnées -->
+    <head>
+        <!-- Le titre de la page -->
+        <title>Présentation de la Formule 1 (CSSv3 Version)</title>
+
+        <!-- Les métadonnées (Standard Metatags) -->
+        <!-- Le codage du document -->
+        <meta charset="utf-8">
+        <!-- Description du document -->
+        <meta name="description" content="Découverte de la discipline reine du sport automobile : la Formule 1">
+        <!-- Mots clés du document -->
+        <meta name="keywords" content="Formule 1, F1, automobile, championnat, monde, sport, course, Grand Prix">
+        <!-- Langue du document -->
+        <meta name="language" content="fr">
+
+        <!-- Métadonnées au format LD-JSON -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Découverte de la Formule 1",
+            "description": "Découvrez les règles, le format, les pilotes et les écuries de la Formule 1",
+            "author": {
+                "@type": "Person",
+                "name": "Etudiant"
+            },
+            "datePublished": "2025-11-03",
+            "image": "https://www.shutterstock.com/image-vector/fi-icon-logo-vector-red-260nw-2181273531.jpg",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://son-first-page.fwh.is"
+            }
+        }
+        </script>
+
+        <!-- Les deux lignes ci-dessous permettent d'utiliser le Framework CSS Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Cette ligne permet d'utiliser mon fichier CSS -->
+        <link rel="stylesheet" type="text/css" href="style_chapitre3.css">
+    </head>
+
+    <!-- Le début du corps de la page -->
+    <body>
+
+        <!-- La classe suivante permet d'ajouter le menu de navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+            <!-- Un conteneur Bootstrap -->
+            <div class="container-fluid">
+
+                <!-- Le bouton pour plier/déplier le menu  -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar">
+                    <!-- Le logo de ce bouton -->
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Le "titre" du menu -->
+                <span class="navbar-brand">Présentation F1</span>
+
+                <!-- La barre de navigation responsive -->
+                <div class="collapse navbar-collapse" id="myNavbar">
+                    <!-- La liste des liens du menu -->
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item"><a class="nav-link" href="https://son-first-page.fwh.is/">Page HTML Simple</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="https://son-first-page.fwh.is/copie_chapitre3.html">Page HTML + CSS</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Ces classes permettent d'ajuster le bourrage et de centrer le texte en plus de personnaliser les couleurs (dans le fichier .CSS en utilisant custom-title) -->
+        <div class="container-fluid p-4 custom-title text-center">
+            <!-- Un titre principal -->
+            <h1>La discipline reine du sport automobile</h1>
+        </div>
+
+        <!-- La classe "container" crée un bloc de taille limitée alors que "container-fluid" prend toute la taille de son conteneur parent-->
+        <div class="container p-3 text-center">
+
+            <!-- Les classes custom-... me permettent de personnaliser chaque bloc -->
+            <div class="container-fluid custom-white-bg">
+
+                <!-- Cette balise permet de mettre l'image et le texte côte à côte -->
+                <div class="row align-items-center">
+
+                    <!-- col-md-6 assure que l'image et le texte auront un espace égal, soit la taille de 6 colonnes Bootstrap sur 12 -->
+                    <div class="col-md-6">
+
+                        <!-- Une balise figure pour contenir l'image -->
+                        <figure aria-labelledby="logof1">
+
+                            <!-- Une image -->
+                            <img src="f1logo.jpg" class="img-fluid" alt="Logo officiel de la Formule 1">
+                            <!-- J'utilise la classe img-fluid afin que l'image soit présentée de manière responsive -->
+
+                            <!-- La légende de la figure -->
+                            <figcaption id="logof1">
+                            <!-- Un lien hypertexte (balise <a>) -->
+                            Logo de la <a href="https://www.formula1.com/" target="_blank">Formule 1</a> depuis 2017
+                            </figcaption>
+
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <!-- Un sous-titre -->
+                        <h2>Les Fondamentaux</h2>
+
+                        <!-- Un paragraphe -->
+                        <p title="Bases">
+                            La Formule 1 est un sport automobile de réputation internationale dont le Championnat du Monde a été fondé en 1950. 20 pilotes (22 à partir de 2026) y participent, répartis dans 10 (11 dès 2026) équipes (appelées couramment "écuries").
+                        </p>
+                        <p title="Objectifs">
+                            Les pilotes ont pour objectif principal l'obtention du titre de Champion du Monde des pilotes. Depuis 1958, il existe également un "Championnat du Monde des Constructeurs automobiles" qui couronne la meilleure écurie de l'année.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid custom-grey-bg">
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+                        <p title="Dirigeants">
+                            A l'heure actuelle, la <abbr title="Formule 1">F1</abbr> est régie par la Fédération Internationale de l'Automobile, la FIA et est gérée par le Formula One Group et par <a href="https://www.libertymedia.com/" target="_blank">Liberty Media</a>.
+                        </p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <figure aria-labelledby="f1australie">
+
+                            <img src="f1australie.jpg" class="img-fluid" alt="Deux voitures en duel">
+
+                            <figcaption id="f1australie">
+                            Une tentative de dépassement
+                            </figcaption>
+
+                        </figure>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container-fluid custom-white-bg">
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+                        <figure aria-labelledby="f1singapour">
+
+                            <img src="f1singapour.jpg" class="img-fluid" alt="Un départ">
+
+                            <figcaption id="f1singapour">
+                            Un départ de GP en F1
+                            </figcaption>
+
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <h2>Règlements et Participants</h2>
+
+                        <p title="Saison">
+                            Un Championnat du Monde de F1 se déroule généralement de Mars à Décembre. Chaque année de compétition est appelée "saison" (comme dans d'autres sports tels que le <a href="https://fr.wikipedia.org/wiki/Football" target="_blank">football</a>, le <a href="https://fr.wikipedia.org/wiki/Cyclisme" target="_blank">cyclisme</a> etc...).
+                        </p>
+
+                        <p title="Week-ends de Grand Prix">
+                            Chaque saison est composée de week-ends de Grand Prix (GP) prenant place dans divers pays du monde, sur des circuits parfois très différents. Un week-end de course commence généralement le jeudi avec une journée "médias" dans laquelle les pilotes et les directeurs d'écuries échangent avec la presse. Le vendredi est généralement consacré aux séances d'essais libres. Le samedi matin voit normalement la dernière séance d'essais alors que l'après-midi laisse place à la séance de <em>Qualifications</em>.
+                            <!-- La balise <em> met en italique son contenu -->
+                        </p>
+
+                        <p title="Qualifications et GP">
+                            Les qualifications ont pour objectif de réaliser le meilleur chrono possible sur un seul tour du circuit, afin de décider de la grille de départ de la course du dimanche. Cette dernière se déroule la plupart du temps le dimanche après-midi et fait une longueur d'environ 300 km. Pour parcourir cette distance, les voitures effectuent de nombreux tours de circuit (Entre 44 et 78 en 2025, en fonction de la longueur du circuit).
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid custom-grey-bg">
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+                        <p title="Circuits les plus utilisés">
+                            Il y a généralement plus d'une vingtaine de week-ends de Grand Prix dans une saison de Formule 1 et donc autant de circuits visités dans le monde. Ceux-ci peuvent varier d'une année à l'autre, mais voici une liste des plus connus :
+                        </p>
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <!-- La classe carousel permet avec Bootstrap de faire des "diapositives". J'ai donc transformé ma liste en diapo grâce à Bootstrap -->
+                        <div id="diapo_circuits" class="carousel custom-part2">
+
+                            <!-- carousel-inner contient toutes les diapositives-->
+                            <div class="carousel-inner">
+
+                                <!-- Un <div> avec la classe carousel-item contient une diapo (active signifie que c'est la première page) -->
+                                <div class="carousel-item active custom-monaco">Circuit de Monaco</div>
+
+                                <div class="carousel-item custom-silverstone">Circuit de Silverstone (Angleterre)</div>
+
+                                <div class="carousel-item custom-monza">Circuit de Monza (Italie)</div>
+
+                                <div class="carousel-item custom-spa">Circuit de Spa-Francorchamps (Belgique)</div>
+
+                                <div class="carousel-item custom-autres">Mais il en existe beaucoup d'autres !</div>
+
+                            </div>
+
+                            <!-- Boutons de navigation vers la page précédente ou suivante -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#diapo_circuits" data-bs-slide="prev">
+
+                                <!-- Logo du bouton -->
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+
+                            <button class="carousel-control-next" type="button" data-bs-target="#diapo_circuits" data-bs-slide="next">
+
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- pt-4 permet d'ajouter du bourrage dans la partie haute du conteneur -->
+            <div class="container-fluid custom-white-bg pt-4">
+
+                <p title="Pilotes et écuries">
+                    Enfin, voici la liste des pilotes et des écuries participant au Championnat du Monde de Formule 1 2025 :
+                </p>
+
+                <!-- table-responsive permet d'avoir un tableau responsive -->
+                <div class="table-responsive">
+
+                    <!-- table-hover met en évidence une ligne lorsque l'on passe la souris dessus, table-bordered ajoute des bordures autour des cellules et align-middle permet de centrer le contenu des cellules. J'ai également ajouté des classes personnalisées sur chaque ligne du tableau -->
+                    <table class="table table-hover table-bordered align-middle">
+
+                        <!-- Une ligne de tableau -->
+                        <tr>
+                            <!-- L'attribut scope permet d'améliorer l'accessibilité, notamment pour les lecteurs d'écran, en indiquant ici que les en-têtes s'appliquent aux colonnes -->
+                            <th scope="col">Ecuries</th>
+                            <th scope="col">Pilotes</th>
+                        </tr>
+                        <tr class="mclaren-bg">
+                            <!-- Une cellule du tableau -->
+                            <td>McLaren F1 Team</td>
+                            <td>Lando Norris et Oscar Piastri</td>
+                        </tr>
+                        <tr class="ferrari-bg">
+                            <td>Scuderia Ferrari HP</td>
+                            <td>Lewis Hamilton et Charles Leclerc</td>
+                        </tr>
+                        <tr class="redbull-bg">
+                            <td>Oracle Red Bull Racing</td>
+                            <td>Max Verstappen et Yuki Tsunoda</td>
+                        </tr>
+                        <tr class="mercedes-bg">
+                            <td>Mercedes-AMG PETRONAS F1 Team</td>
+                            <td>George Russell et Andrea Kimi Antonelli</td>
+                        </tr>
+                        <tr class="aston-bg">
+                            <td>Aston Martin Aramco F1 Team</td>
+                            <td>Fernando Alonso et Lance Stroll</td>
+                        </tr>
+                        <tr class="alpine-bg">
+                            <td>BWT Alpine F1 Team</td>
+                            <td>Pierre Gasly et Franco Colapinto</td>
+                        </tr>
+                        <tr class="haas-bg">
+                            <td>MoneyGram Haas F1 Team</td>
+                            <td>Esteban Ocon et Oliver Bearman</td>
+                        </tr>
+                        <tr class="racingbulls-bg">
+                            <td>Visa Cash App Racing Bulls F1 Team</td>
+                            <td>Isack Hadjar et Liam Lawson</td>
+                        </tr>
+                        <tr class="williams-bg">
+                            <td>Atlassian Williams Racing</td>
+                            <td>Carlos Sainz Jr et Alexander Albon</td>
+                        </tr>
+                        <tr class="sauber-bg">
+                            <td>Stake F1 Team Kick Sauber</td>
+                            <td>Nico Hülkenberg et Gabriel Bortoleto</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="container-fluid custom-grey-bg">
+                <div class="row align-items-center">
+
+                    <div class="col-md-6">
+                        <figure aria-labelledby="f1monza">
+
+                            <img src="f1monza2021.jpg" class="img-fluid" alt="Un crash">
+
+                            <figcaption id="f1monza">
+                            Un accident spectaculaire entre Hamilton et Verstappen en 2021, heureusement sans conséquences humaines
+                            </figcaption>
+
+                        </figure>
+                    </div>
+
+                    <div class="col-md-6">
+                        <p title="Spectacle mais risque">
+                            A noter que la F1 est un sport souvent spectaculaire mais aussi dangereux en raison du risque d'accident (ou "crash") à la moindre erreur des pilotes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- pb-4 permet d'ajouter du bourrage dans la partie basse du conteneur -->
+            <div class="container-fluid custom-white-bg pb-4">
+                <figure aria-labelledby="videoF1">
+
+                    <!-- Une vidéo avec texte au cas où la vidéo ne s'afficherait pas. "ratio ratio-16x9" permet de garder un ratio de 16x9 tout en rendant l'affichage de la vidéo responsive -->
+                    <div class="ratio ratio-16x9">
+                        <video controls>
+                            <source src="videoF1.webm" type="video/webm">
+                            Votre navigateur ne supporte pas la balise vidéo.
+                        </video>
+                    </div>
+
+                    <figcaption id="videoF1">
+                    Les monoplaces de F1 font aussi le show en dehors des circuits !
+                    </figcaption>
+
+                </figure>
+            </div>
+        </div>
+
+        <!-- Le pied de page -->
+        <footer>
+            Source : <a href="https://fr.wikipedia.org/wiki/Formule_1" target="_blank">Wikipedia</a>
+        </footer>
+    </body>
+
+</html>
