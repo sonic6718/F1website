@@ -1,0 +1,240 @@
+<!-- *****************************************************
+
+# Nom ......... : index.html
+
+# Rôle ........ : Site web sur le thème de la Formule 1
+
+# Auteur ...... : Etudiant
+
+# Version ..... : V1.0
+
+# Date ........ : 27/10/2025
+
+# Licence ..... : réalisé dans le cadre du cours de L1 "Informatique Fondamentale, Partie 2 : UOR"
+
+# (../..)
+
+# Compilation : Pas de compilation pour un site web
+
+# Usage : Ouvrir le fichier avec un navigateur web (ex : Firefox)
+
+# ****************************************************** -->
+
+<!-- Le début du document HTML -->
+<!DOCTYPE html>
+<!-- Langue : Français -->
+<html lang="fr">
+
+    <!-- Début des métadonnées -->
+    <head>
+        <!-- Le titre de la page -->
+        <title>Présentation de la Formule 1</title>
+
+        <!-- Les métadonnées (Standard Metatags) -->
+        <!-- Le codage du document -->
+        <meta charset="utf-8">
+        <!-- Description du document -->
+        <meta name="description" content="Découverte de la discipline reine du sport automobile : la Formule 1">
+        <!-- Mots clés du document -->
+        <meta name="keywords" content="Formule 1, F1, automobile, championnat, monde, sport, course, Grand Prix">
+        <!-- Langue du document -->
+        <meta name="language" content="fr">
+
+        <!-- Métadonnées au format LD-JSON -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Découverte de la Formule 1",
+            "description": "Découvrez les règles, le format, les pilotes et les écuries de la Formule 1",
+            "author": {
+                "@type": "Person",
+                "name": "Etudiant"
+            },
+            "datePublished": "2025-11-03",
+            "image": "https://www.shutterstock.com/image-vector/fi-icon-logo-vector-red-260nw-2181273531.jpg",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://son-first-page.fwh.is"
+            }
+        }
+        </script>
+    </head>
+
+    <!-- Le début du corps de la page -->
+    <body>
+        <!-- Un titre principal -->
+        <h1>La discipline reine du sport automobile</h1>
+        <!-- Une ligne horizontale pour couper la page (en l'absence de CSS) -->
+        <hr>
+        <!-- Un sous-titre -->
+        <h2>Les Fondamentaux</h2>
+
+        <!-- Une balise figure pour contenir l'image -->
+        <figure aria-labelledby="logof1">
+
+            <!-- Une image -->
+            <img src="f1logo.jpg" width="500" alt="Logo officiel de la Formule 1">
+            <!-- J'utilise exceptionnellement width (même si c'est une propriété CSS) car sinon mon image est beaucoup trop grande -->
+
+            <!-- La légende de la figure -->
+            <figcaption id="logof1">
+            <!-- Un lien hypertexte (balise <a>) -->
+            Logo de la <a href="https://www.formula1.com/" target="_blank">Formule 1</a> depuis 2017
+            </figcaption>
+
+        </figure>
+
+        <!-- Un paragraphe -->
+        <p title="Bases">
+            La Formule 1 est un sport automobile de réputation internationale dont le Championnat du Monde a été fondé en 1950. 20 pilotes (22 à partir de 2026) y participent, répartis dans 10 (11 dès 2026) équipes (appelées couramment "écuries").
+        </p>
+        <p title="Objectifs">
+            Les pilotes ont pour objectif principal l'obtention du titre de Champion du Monde des pilotes. Depuis 1958, il existe également un "Championnat du Monde des Constructeurs automobiles" qui couronne la meilleure écurie de l'année.
+        </p>
+
+        <figure aria-labelledby="f1australie">
+
+            <img src="f1australie.jpg" width="500" alt="Deux voitures en duel">
+
+            <figcaption id="f1australie">
+            Une tentative de dépassement
+            </figcaption>
+
+        </figure>
+
+        <p title="Dirigeants">
+            A l'heure actuelle, la <abbr title="Formule 1">F1</abbr> est régie par la Fédération Internationale de l'Automobile, la FIA et est gérée par le Formula One Group et par <a href="https://www.libertymedia.com/" target="_blank">Liberty Media</a>.
+        </p>
+
+        <hr>
+
+        <h2>Règlements et Participants</h2>
+
+        <hr>
+
+        <p title="Saison">
+            Un Championnat du Monde de F1 se déroule généralement de Mars à Décembre. Chaque année de compétition est appelée "saison" (comme dans d'autres sports tels que le <a href="https://fr.wikipedia.org/wiki/Football" target="_blank">football</a>, le <a href="https://fr.wikipedia.org/wiki/Cyclisme" target="_blank">cyclisme</a> etc...).
+        </p>
+        <p title="Week-ends de Grand Prix">
+            Chaque saison est composée de week-ends de Grand Prix (GP) prenant place dans divers pays du monde, sur des circuits parfois très différents. Un week-end de course commence généralement le jeudi avec une journée "médias" dans laquelle les pilotes et les directeurs d'écuries échangent avec la presse. Le vendredi est généralement consacré aux séances d'essais libres. Le samedi matin voit normalement la dernière séance d'essais alors que l'après-midi laisse place à la séance de <em>Qualifications</em>.
+            <!-- La balise <em> met en italique son contenu -->
+        </p>
+        <p title="Qualifications et GP">
+            Les qualifications ont pour objectif de réaliser le meilleur chrono possible sur un seul tour du circuit, afin de décider de la grille de départ de la course du dimanche. Cette dernière se déroule la plupart du temps le dimanche après-midi et fait une longueur d'environ 300 km. Pour parcourir cette distance, les voitures effectuent de nombreux tours de circuit (Entre 44 et 78 en 2025, en fonction de la longueur du circuit).
+        </p>
+
+        <figure aria-labelledby="f1singapour">
+
+            <img src="f1singapour.jpg" width="500" alt="Un départ">
+
+            <figcaption id="f1singapour">
+            Un départ de GP en F1
+            </figcaption>
+
+        </figure>
+
+        <p title="Circuits les plus utilisés">
+            Il y a généralement plus d'une vingtaine de week-ends de Grand Prix dans une saison de Formule 1 et donc autant de circuits visités dans le monde. Ceux-ci peuvent varier d'une année à l'autre, mais voici une liste des plus connus :
+        </p>
+        <!-- Le début d'une liste -->
+        <ul>
+            <!-- Un élément de liste -->
+            <li>Circuit de Monaco</li>
+            <li>Circuit de Silverstone (Angleterre)</li>
+            <li>Circuit de Monza (Italie)</li>
+            <li>Circuit de Spa-Francorchamps (Belgique)</li>
+            <li>Mais il en existe beaucoup d'autres !</li>
+        </ul>
+        <p title="Pilotes et écuries">
+            Enfin, voici la liste des pilotes et des écuries participant au Championnat du Monde de Formule 1 2025 :
+        </p>
+        <!-- Le début d'un tableau -->
+        <table>
+            <!-- Une ligne de tableau -->
+            <tr>
+            	<!-- L'attribut scope permet d'améliorer l'accessibilité, notamment pour les lecteurs d'écran, en indiquant ici que les en-têtes s'appliquent aux colonnes -->
+                <th scope="col">Ecuries</th>
+                <th scope="col">Pilotes</th>
+            </tr>
+            <tr>
+                <!-- Une cellule du tableau -->
+                <td>McLaren F1 Team</td>
+                <td>Lando Norris et Oscar Piastri</td>
+            </tr>
+            <tr>
+                <td>Scuderia Ferrari HP</td>
+                <td>Lewis Hamilton et Charles Leclerc</td>
+            </tr>
+            <tr>
+                <td>Oracle Red Bull Racing</td>
+                <td>Max Verstappen et Yuki Tsunoda</td>
+            </tr>
+            <tr>
+                <td>Mercedes-AMG PETRONAS F1 Team</td>
+                <td>George Russell et Andrea Kimi Antonelli</td>
+            </tr>
+            <tr>
+                <td>Aston Martin Aramco F1 Team</td>
+                <td>Fernando Alonso et Lance Stroll</td>
+            </tr>
+            <tr>
+                <td>BWT Alpine F1 Team</td>
+                <td>Pierre Gasly et Franco Colapinto</td>
+            </tr>
+            <tr>
+                <td>MoneyGram Haas F1 Team</td>
+                <td>Esteban Ocon et Oliver Bearman</td>
+            </tr>
+            <tr>
+                <td>Visa Cash App Racing Bulls F1 Team</td>
+                <td>Isack Hadjar et Liam Lawson</td>
+            </tr>
+            <tr>
+                <td>Atlassian Williams Racing</td>
+                <td>Carlos Sainz Jr et Alexander Albon</td>
+            </tr>
+            <tr>
+                <td>Stake F1 Team Kick Sauber</td>
+                <td>Nico Hülkenberg et Gabriel Bortoleto</td>
+            </tr>
+        </table>
+        <p title="Spectacle mais risque">
+            A noter que la F1 est un sport souvent spectaculaire mais aussi dangereux en raison du risque d'accident (ou "crash") à la moindre erreur des pilotes.
+        </p>
+
+        <figure aria-labelledby="f1monza">
+
+            <img src="f1monza2021.jpg" width="500" alt="Un crash">
+
+            <figcaption id="f1monza">
+            Un accident spectaculaire entre Hamilton et Verstappen en 2021, heureusement sans conséquences humaines
+            </figcaption>
+
+        </figure>
+
+        <hr>
+
+        <figure aria-labelledby="videoF1">
+
+            <!-- Une vidéo avec texte au cas où la vidéo ne s'afficherait pas -->
+            <video width="500" height="500" controls>
+                <source src="videoF1.webm" type="video/webm">
+                Votre navigateur ne supporte pas la balise vidéo.
+            </video>
+
+            <figcaption id="videoF1">
+            Les monoplaces de F1 font aussi le show en dehors des circuits !
+            </figcaption>
+
+        </figure>
+
+        <hr>
+
+        <!-- Le pied de page -->
+        <footer>
+            Source : <a href="https://fr.wikipedia.org/wiki/Formule_1" target="_blank">Wikipedia</a>
+        </footer>
+    </body>
+
+</html>
